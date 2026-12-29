@@ -1,0 +1,1 @@
+{"description":"Post-quantum wallet exposure scanner — paste an address, never a seed","license":"MIT","name":"deco-pq-shield","scripts":{"scan":"node src/cli.js","test":"node --test"},"type":"module","version":"0.1.0"}
